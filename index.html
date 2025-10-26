@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thanh's Dating Profile</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <header id="header">
+      <h1>Thanh's Dating Profile</h1>
+      <h2>Looking for someone to walk through youth together</h2>
+    </header>
+
+    <main>
+      <section id="aboutMe">
+        <div class="profile-photo">
+          <img
+            src="a8ff2740-bcc4-47c8-9a05-3cb9513cc29f.jpg"
+            alt="Thanh's portrait"
+          />
+        </div>
+        <div class="about-text">
+          <p>
+            Hey there! I’m Thanh, 20 — a curious soul passionate about
+            technology, music, sports, and gaming. I’m always up for new
+            experiences and find peace in nature.
+          </p>
+        </div>
+      </section>
+
+      <section id="basicInformation">
+        <h3>Basic Information</h3>
+        <table>
+          <colgroup>
+            <col class="Category" />
+            <col class="Details" />
+          </colgroup>
+
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Details</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Age</td>
+              <td>20</td>
+            </tr>
+            <tr>
+              <td>Occupation</td>
+              <td>Game Developer</td>
+            </tr>
+            <tr>
+              <td rowspan="2">Hobbies</td>
+              <td>Gaming, Listening to music</td>
+            </tr>
+            <tr>
+              <td>Sports, Traveling</td>
+            </tr>
+          </tbody>
+
+          <tfoot>
+            <td colspan="2">Information updated in 2025</td>
+          </tfoot>
+        </table>
+      </section>
+
+      <section id="Music">
+        <h3>Favorite Music</h3>
+        <audio controls>
+          <source src="giá như.mp3" type="audio/mpeg" />
+        </audio>
+      </section>
+
+      <section id="AdditionalContent">
+        <h3>Favorite Date Spots</h3>
+        <p>
+          Hanoi has countless lovely spots for a date – these are the places I’d
+          love to explore with you 🍰
+        </p>
+
+        <div class="video-grid">
+          <div class="video-item">
+            <iframe
+              src="https://www.youtube.com/embed/XJ45msOsdaI?si=uog8pOv_7fVWBjnf"
+              title="Hanoi Cathedral"
+              allowfullscreen
+            ></iframe>
+            <p class="PlacetoDate">Hanoi Cathedral</p>
+          </div>
+
+          <div class="video-item">
+            <iframe
+              src="https://www.youtube.com/embed/cxZin7sThfY?si=6LGxpuIhnosjd_BJ"
+              title="Hanoi Book Street"
+              allowfullscreen
+            ></iframe>
+            <p class="PlacetoDate">Hanoi Book Street</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="FindAMatch">
+        <h3>Find Your Match</h3>
+        <form action="Thankyou.html" method="get">
+          <fieldset>
+            <legend>Your Information</legend>
+            <label>Name:</label>
+            <input type="text" name="name" required />
+            <label>Email:</label>
+            <input type="email" name="email" required />
+            <label>Password:</label>
+            <input type="password" name="password" required />
+          </fieldset>
+
+          <fieldset>
+            <legend>Desired Partner</legend>
+            <label>Gender:</label>
+            <div class="radio-group">
+              <label
+                ><input type="radio" name="gender" value="male" /> Male</label
+              >
+              <label
+                ><input type="radio" name="gender" value="female" />
+                Female</label
+              >
+            </div>
+
+            <label>Hobbies:</label>
+            <div class="radio-group">
+              <label
+                ><input type="radio" name="hobbies" value="travel" />
+                Travel</label
+              >
+              <label
+                ><input type="radio" name="hobbies" value="music" />
+                Music</label
+              >
+              <label
+                ><input type="radio" name="hobbies" value="sports" />
+                Sports</label
+              >
+            </div>
+
+            <label>Country:</label>
+            <select>
+              <option>Vietnam</option>
+              <option>Japan</option>
+              <option>Korea</option>
+              <option>USA</option>
+            </select>
+
+            <label>Desired Occupation:</label>
+            <input list="occupations" name="occupation" />
+            <datalist id="occupations">
+              <option value="Engineer"></option>
+              <option value="Designer"></option>
+              <option value="Teacher"></option>
+              <option value="Artist"></option>
+            </datalist>
+
+            <label>Message:</label>
+            <textarea rows="4" cols="30"></textarea>
+
+            <button type="submit">Submit Information</button>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 Thanh’s Dating Profile | Designed with Tran Thanh❤️</p>
+    </footer>
+  </body>
+</html>
